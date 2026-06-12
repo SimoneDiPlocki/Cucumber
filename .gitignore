@@ -1,0 +1,3 @@
+# Project exclude paths
+/calculator/target/
+/taskmanager/target/
